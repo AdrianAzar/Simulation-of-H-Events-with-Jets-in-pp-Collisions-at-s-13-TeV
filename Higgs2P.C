@@ -10,7 +10,7 @@
 #include <fstream>
 #include <string>
 #include <cmath>
-
+//In my linux env, I used gedit. No need for most of these #
 
 // Diphoton mass calculation
 double calcMass(double pt1,double eta1,double phi1,double pt2,double eta2,double phi2){
